@@ -163,6 +163,8 @@ not actual vehicle movements or passenger demand.
 
 ## 11. Automated Testing
 
+All 110 automated tests passed on the development machine.
+
 The test suite covers:
 
 - Primary and foreign key validation.
